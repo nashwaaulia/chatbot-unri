@@ -1,0 +1,525 @@
+﻿teks_input,intent,entitas,kategori,contoh_jawaban
+Halo,greeting,,umum,Halo! Selamat datang di layanan informasi akademik UNRI. Ada yang bisa saya bantu?
+Hai,greeting,,umum,Hai! Saya siap membantu informasi akademik UNRI 😊
+Hei,greeting,,umum,Hei! Ada yang bisa saya bantu?
+Selamat pagi,greeting,,umum,Selamat pagi! Ada yang bisa saya bantu seputar akademik UNRI?
+Selamat siang,greeting,,umum,Selamat siang! Silakan tanyakan informasi akademik yang kamu butuhkan
+Selamat malam,greeting,,umum,Selamat malam! Ada yang bisa saya bantu seputar informasi akademik UNRI?
+Apa yang bisa kamu bantu?,tanya_bot,,umum,"Saya bisa bantu informasi: jadwal akademik, beasiswa, prosedur KRS/wisuda/legalisir, info fakultas dan prodi, pendaftaran mahasiswa baru, dan peraturan akademik UNRI"
+Kamu bisa apa saja?,tanya_bot,,umum,"Saya bisa menjawab pertanyaan seputar akademik UNRI seperti jadwal, beasiswa, prosedur, dan informasi umum kampus"
+Siapa kamu?,tanya_bot,,umum,Saya adalah chatbot informasi akademik Universitas Riau (UNRI). Saya siap membantu kamu menemukan informasi akademik dengan cepat!
+Kapan jadwal UTS semester ini?,tanya_jadwal_ujian,,kalender,"Jadwal UTS semester ini dapat dilihat di kalender akademik resmi UNRI di unri.ac.id/kalender-akademik
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+Kapan mulai UTS?,tanya_jadwal_ujian,,kalender,"Silakan cek kalender akademik UNRI untuk jadwal UTS terbaru
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+UTS dimulai tanggal berapa?,tanya_jadwal_ujian,,kalender,"Tanggal UTS tercantum di kalender akademik UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+jadwal uts,tanya_jadwal_ujian,,kalender,"Jadwal UTS semester ini dapat dilihat di kalender akademik resmi UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+uts kapan,tanya_jadwal_ujian,,kalender,"Silakan cek kalender akademik UNRI untuk jadwal UTS terbaru
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+info uts,tanya_jadwal_ujian,,kalender,"Informasi jadwal UTS tersedia di kalender akademik UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+Jadwal UAS kapan?,tanya_jadwal_ujian,,kalender,"Jadwal UAS dapat dicek di kalender akademik resmi UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+Kapan UAS semester genap?,tanya_jadwal_ujian,semester=genap,kalender,"UAS semester genap jadwalnya ada di kalender akademik UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+Tanggal berapa UAS dimulai?,tanya_jadwal_ujian,,kalender,"Silakan cek kalender akademik di unri.ac.id untuk tanggal pasti UAS
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+jadwal uas,tanya_jadwal_ujian,,kalender,"Jadwal UAS dapat dicek di kalender akademik resmi UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+uas kapan,tanya_jadwal_ujian,,kalender,"Silakan cek kalender akademik UNRI untuk jadwal UAS terbaru
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+Kapan wisuda UNRI?,tanya_wisuda,,kalender,"Informasi jadwal wisuda UNRI diumumkan melalui portal resmi dan akademik.unri.ac.id
+📎 Info lengkap: https://akademik.unri.ac.id"
+Wisuda periode ini kapan?,tanya_wisuda,,kalender,"Jadwal wisuda tersedia di portal akademik UNRI
+📎 Info lengkap: https://akademik.unri.ac.id"
+Kapan pendaftaran wisuda dibuka?,tanya_wisuda,,kalender,"Pendaftaran wisuda online dibuka sesuai pengumuman di portal akademik UNRI
+📎 Info lengkap: https://akademik.unri.ac.id"
+wisuda kapan,tanya_wisuda,,kalender,"Informasi jadwal wisuda tersedia di portal akademik UNRI
+📎 Info lengkap: https://akademik.unri.ac.id"
+jadwal wisuda,tanya_wisuda,,kalender,"Jadwal wisuda dapat dicek melalui portal akademik UNRI
+📎 Info lengkap: https://akademik.unri.ac.id"
+Kapan batas pengisian KRS?,tanya_krs,,kalender,"Batas pengisian KRS tercantum di kalender akademik UNRI tiap awal semester
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+KRS dibuka tanggal berapa?,tanya_krs,,kalender,"Jadwal buka-tutup KRS ada di kalender akademik UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+Kapan KRS semester ganjil?,tanya_krs,semester=ganjil,kalender,"Cek kalender akademik UNRI untuk jadwal KRS semester ganjil
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+jadwal krs,tanya_krs,,kalender,"Jadwal pengisian KRS dapat dilihat di kalender akademik UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+krs kapan dibuka,tanya_krs,,kalender,"Jadwal buka KRS tersedia di kalender akademik UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+Bagaimana cara isi KRS?,tanya_krs,,akademik,"KRS diisi secara online melalui portal akademik UNRI sesuai jadwal yang ditentukan tiap awal semester
+📎 Info lengkap: https://portal.unri.ac.id"
+Langkah-langkah pengisian KRS?,tanya_krs,,akademik,"Login portal akademik → pilih semester → pilih mata kuliah → simpan KRS → cetak/screenshot sebagai bukti
+📎 Info lengkap: https://portal.unri.ac.id"
+KRS diisi di mana?,tanya_krs,,akademik,"KRS diisi melalui portal akademik online UNRI di portal.unri.ac.id
+📎 Info lengkap: https://portal.unri.ac.id"
+pengisian krs,tanya_krs,,akademik,"Login ke portal akademik lalu pilih mata kuliah yang akan diambil
+📎 Info lengkap: https://portal.unri.ac.id"
+Apa saja beasiswa di UNRI?,tanya_beasiswa,,beasiswa,"Beasiswa di UNRI antara lain: KIP Kuliah, Beasiswa Prestasi, Beasiswa Bank Indonesia, dan beasiswa kerjasama lainnya
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+Beasiswa apa yang bisa saya daftar?,tanya_beasiswa,,beasiswa,"UNRI menyediakan berbagai beasiswa. Cek unri.ac.id/beasiswa untuk daftar lengkapnya
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+Ada beasiswa untuk mahasiswa berprestasi?,tanya_beasiswa,,beasiswa,"Ya ada, UNRI memiliki beasiswa prestasi akademik. Info lengkap di unri.ac.id/beasiswa
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+info beasiswa,tanya_beasiswa,,beasiswa,"Informasi beasiswa dapat dilihat melalui website resmi UNRI
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+beasiswa unri,tanya_beasiswa,,beasiswa,"UNRI menyediakan berbagai jenis beasiswa untuk mahasiswa
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+Apa saja fakultas di UNRI?,tanya_fakultas,,fakultas,"UNRI memiliki 10 fakultas: Teknik, Ekonomi dan Bisnis, FISIP, MIPA, Pertanian, Perikanan dan Kelautan, FKIP, Kedokteran, Hukum, dan Keperawatan
+📎 Info lengkap: https://unri.ac.id/fakultas"
+Berapa jumlah fakultas di UNRI?,tanya_fakultas,,fakultas,"UNRI memiliki 10 fakultas dan 1 Program Pascasarjana
+📎 Info lengkap: https://unri.ac.id/fakultas"
+daftar fakultas,tanya_fakultas,,fakultas,"UNRI memiliki beberapa fakultas seperti FMIPA, FISIP, FEB, Teknik, dan lainnya
+📎 Info lengkap: https://unri.ac.id/fakultas"
+fakultas unri,tanya_fakultas,,fakultas,"Daftar fakultas UNRI tersedia di website resmi universitas
+📎 Info lengkap: https://unri.ac.id/fakultas"
+Ada jurusan apa saja di Fakultas Teknik?,tanya_fakultas,fakultas=Teknik,fakultas,"Fakultas Teknik UNRI memiliki beberapa program studi seperti Teknik Informatika, Teknik Elektro, Teknik Sipil, dll
+📎 Info lengkap: https://unri.ac.id/fakultas"
+Jurusan apa yang ada di FMIPA UNRI?,tanya_fakultas,fakultas=MIPA,fakultas,"FMIPA UNRI memiliki prodi Matematika, Fisika, Kimia, Biologi, dan Ilmu Komputer
+📎 Info lengkap: https://unri.ac.id/fakultas"
+Bagaimana cara legalisir ijazah di UNRI?,tanya_transkrip,,akademik,"Legalisir ijazah dilakukan di Biro Akademik UNRI dengan membawa ijazah asli dan fotokopi beserta persyaratan administrasi
+📎 Info lengkap: https://akademik.unri.ac.id"
+Cara legalisir transkrip nilai?,tanya_transkrip,,akademik,"Legalisir transkrip nilai bisa dilakukan di fakultas atau Biro Akademik UNRI
+📎 Info lengkap: https://akademik.unri.ac.id"
+Bagaimana daftar wisuda online?,tanya_wisuda,,akademik,"Pendaftaran wisuda dilakukan di portal akademik UNRI saat periode pendaftaran wisuda dibuka
+📎 Info lengkap: https://akademik.unri.ac.id"
+Syarat daftar wisuda apa saja?,tanya_wisuda,,akademik,"Syarat wisuda: lulus semua mata kuliah, bebas tanggungan perpustakaan, bebas tanggungan keuangan, dan nilai TOEFL memenuhi syarat
+📎 Info lengkap: https://akademik.unri.ac.id"
+Berapa SKS maksimal per semester?,tanya_sks,,peraturan,"Maksimal SKS yang bisa diambil tergantung IPK: IPK ≥3.00 bisa ambil 24 SKS, IPK 2.50-2.99 maksimal 21 SKS
+📎 Info lengkap: https://akademik.unri.ac.id"
+Berapa SKS minimal yang harus diambil?,tanya_sks,,peraturan,"Minimal pengambilan SKS per semester umumnya 12 SKS untuk mahasiswa reguler
+📎 Info lengkap: https://akademik.unri.ac.id"
+Apa itu SKS?,tanya_sks,,akademik,"SKS (Satuan Kredit Semester) adalah ukuran beban belajar mahasiswa
+📎 Info lengkap: https://akademik.unri.ac.id"
+Apa itu KRS?,tanya_krs,,akademik,"KRS (Kartu Rencana Studi) adalah dokumen rencana mata kuliah yang akan diambil mahasiswa dalam satu semester
+📎 Info lengkap: https://portal.unri.ac.id"
+Apa itu KHS?,tanya_nilai_khs,,akademik,"KHS (Kartu Hasil Studi) adalah dokumen yang memuat nilai mata kuliah dalam satu semester
+📎 Info lengkap: https://portal.unri.ac.id"
+Apa itu IPK?,tanya_nilai_khs,,akademik,"IPK (Indeks Prestasi Kumulatif) adalah rata-rata nilai keseluruhan mata kuliah
+📎 Info lengkap: https://portal.unri.ac.id"
+khs,tanya_nilai_khs,,akademik,"KHS (Kartu Hasil Studi) adalah dokumen yang memuat nilai mata kuliah dalam satu semester
+📎 Info lengkap: https://portal.unri.ac.id"
+pengertian khs,tanya_nilai_khs,,akademik,"KHS (Kartu Hasil Studi) adalah dokumen yang memuat nilai mata kuliah dalam satu semester
+📎 Info lengkap: https://portal.unri.ac.id"
+arti khs,tanya_nilai_khs,,akademik,"KHS adalah Kartu Hasil Studi yang berisi nilai mahasiswa setiap semester
+📎 Info lengkap: https://portal.unri.ac.id"
+ipk,tanya_nilai_khs,,akademik,"IPK (Indeks Prestasi Kumulatif) adalah rata-rata nilai keseluruhan mata kuliah
+📎 Info lengkap: https://portal.unri.ac.id"
+pengertian ipk,tanya_nilai_khs,,akademik,"IPK adalah Indeks Prestasi Kumulatif, yaitu nilai rata-rata kumulatif mahasiswa selama masa studi
+📎 Info lengkap: https://portal.unri.ac.id"
+arti ipk,tanya_nilai_khs,,akademik,"IPK adalah ukuran rata-rata prestasi akademik mahasiswa secara keseluruhan
+📎 Info lengkap: https://portal.unri.ac.id"
+Bagaimana cara cek nilai?,tanya_nilai_khs,,akademik,"Nilai bisa dicek melalui portal akademik atau SIAKAD UNRI setelah dosen menginputkan nilai
+📎 Info lengkap: https://portal.unri.ac.id"
+Di mana lihat transkrip nilai?,tanya_nilai_khs,,akademik,"Transkrip nilai dapat dilihat dan dicetak melalui portal akademik UNRI
+📎 Info lengkap: https://portal.unri.ac.id"
+Jadwal UTS/UAS,tanya_jadwal_ujian,,kalender,"Jadwal UTS dan UAS dapat dilihat melalui kalender akademik resmi UNRI atau pengumuman akademik terbaru.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+jadwal uts uas,tanya_jadwal_ujian,,kalender,"Jadwal UTS dan UAS dapat dilihat melalui kalender akademik resmi UNRI.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+jadwal ujian,tanya_jadwal_ujian,,kalender,"Jadwal ujian UTS dan UAS dapat dilihat melalui kalender akademik resmi UNRI.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+Cara daftar wisuda,tanya_wisuda,,akademik,"Pendaftaran wisuda dilakukan melalui portal akademik UNRI saat periode pendaftaran wisuda dibuka.
+📎 Info lengkap: https://akademik.unri.ac.id"
+daftar wisuda,tanya_wisuda,,akademik,"Pendaftaran wisuda dilakukan secara online melalui portal akademik UNRI sesuai jadwal yang diumumkan.
+📎 Info lengkap: https://akademik.unri.ac.id"
+bagaimana cara daftar wisuda,tanya_wisuda,,akademik,"Mahasiswa dapat mendaftar wisuda melalui portal akademik UNRI setelah memenuhi syarat kelulusan dan administrasi.
+📎 Info lengkap: https://akademik.unri.ac.id"
+Daftar masuk UNRI,tanya_pendaftaran,,pendaftaran,"Pendaftaran masuk UNRI dilakukan melalui jalur SNBP, SNBT, dan Jalur Mandiri sesuai ketentuan penerimaan mahasiswa baru.
+📎 Info lengkap: https://unri.ac.id/penerimaan-mahasiswa-baru"
+cara daftar masuk unri,tanya_pendaftaran,,pendaftaran,"Calon mahasiswa dapat mendaftar ke UNRI melalui jalur SNBP, SNBT, atau Jalur Mandiri sesuai jadwal penerimaan mahasiswa baru.
+📎 Info lengkap: https://unri.ac.id/penerimaan-mahasiswa-baru"
+pendaftaran unri,tanya_pendaftaran,,pendaftaran,"Informasi pendaftaran UNRI dapat dilihat melalui website resmi UNRI atau laman penerimaan mahasiswa baru.
+📎 Info lengkap: https://unri.ac.id/penerimaan-mahasiswa-baru"
+daftar fakultas unri,tanya_fakultas,,fakultas,"Daftar fakultas UNRI meliputi Teknik, Ekonomi dan Bisnis, FISIP, MIPA, Pertanian, Perikanan dan Kelautan, FKIP, Kedokteran, Hukum, dan Keperawatan.
+📎 Info lengkap: https://unri.ac.id/fakultas"
+fakultas apa saja di unri,tanya_fakultas,,fakultas,"UNRI memiliki 10 fakultas dan 1 Program Pascasarjana.
+📎 Info lengkap: https://unri.ac.id/fakultas"
+Bagaimana cara login portal akademik?,tanya_portal_akademik,,akademik,"Mahasiswa dapat login ke portal akademik UNRI menggunakan akun dan password yang diberikan oleh pihak universitas.
+📎 Info lengkap: https://portal.unri.ac.id"
+Saya lupa password portal akademik,tanya_portal_akademik,,akademik,"Jika lupa password portal akademik, silakan hubungi admin fakultas atau bagian akademik untuk reset akun.
+📎 Info lengkap: https://portal.unri.ac.id"
+Cara reset password portal,tanya_portal_akademik,,akademik,"Reset password portal akademik dapat dilakukan melalui admin akademik atau layanan IT kampus.
+📎 Info lengkap: https://portal.unri.ac.id"
+Apa itu portal akademik?,tanya_portal_akademik,,akademik,"Portal akademik adalah sistem online UNRI yang digunakan mahasiswa untuk mengakses KRS, KHS, jadwal kuliah, dan layanan akademik lainnya.
+📎 Info lengkap: https://portal.unri.ac.id"
+Bagaimana cara cuti kuliah?,tanya_cuti_akademik,,akademik,"Pengajuan cuti kuliah dilakukan melalui fakultas masing-masing dengan memenuhi persyaratan administrasi yang berlaku.
+📎 Info lengkap: https://akademik.unri.ac.id"
+Apa syarat cuti kuliah?,tanya_cuti_akademik,,akademik,"Syarat cuti kuliah biasanya meliputi surat permohonan, persetujuan akademik, dan administrasi yang telah diselesaikan.
+📎 Info lengkap: https://akademik.unri.ac.id"
+Cara mengajukan cuti kuliah,tanya_cuti_akademik,,akademik,"Mahasiswa dapat mengajukan cuti kuliah melalui bagian akademik fakultas.
+📎 Info lengkap: https://akademik.unri.ac.id"
+Bagaimana cara melihat jadwal kuliah?,tanya_kalender,,akademik,"Jadwal kuliah dapat dilihat melalui portal akademik atau sistem informasi akademik UNRI.
+📎 Info lengkap: https://portal.unri.ac.id"
+Di mana lihat jadwal kuliah?,tanya_kalender,,akademik,"Mahasiswa dapat melihat jadwal kuliah melalui portal akademik UNRI.
+📎 Info lengkap: https://portal.unri.ac.id"
+jadwal kuliah,tanya_kalender,,akademik,"Informasi jadwal kuliah tersedia di portal akademik UNRI.
+📎 Info lengkap: https://portal.unri.ac.id"
+Apa itu transkrip nilai?,tanya_transkrip,,akademik,"Transkrip nilai adalah dokumen yang berisi seluruh nilai mata kuliah yang telah ditempuh mahasiswa selama masa studi.
+📎 Info lengkap: https://akademik.unri.ac.id"
+Cara cetak KHS,tanya_nilai_khs,,akademik,"KHS dapat dicetak melalui portal akademik setelah nilai diumumkan.
+📎 Info lengkap: https://portal.unri.ac.id"
+Bagaimana cara cetak KRS?,tanya_krs,,akademik,"KRS dapat dicetak melalui portal akademik setelah proses pengisian selesai.
+📎 Info lengkap: https://portal.unri.ac.id"
+Apakah UNRI memiliki perpustakaan?,tanya_perpustakaan,,informasi_umum,"UNRI memiliki perpustakaan pusat yang dapat digunakan mahasiswa untuk kegiatan akademik dan peminjaman buku.
+📎 Info lengkap: https://lib.unri.ac.id"
+Di mana lokasi perpustakaan UNRI?,tanya_perpustakaan,,informasi_umum,"Perpustakaan UNRI berada di lingkungan kampus utama Universitas Riau.
+📎 Info lengkap: https://lib.unri.ac.id"
+Bagaimana cara melihat IPK?,tanya_nilai_khs,,akademik,"IPK dapat dilihat melalui portal akademik atau sistem informasi akademik UNRI.
+📎 Info lengkap: https://portal.unri.ac.id"
+Cara cek IPK,tanya_nilai_khs,,akademik,"Mahasiswa dapat melihat IPK melalui portal akademik UNRI.
+📎 Info lengkap: https://portal.unri.ac.id"
+Bagaimana cara melihat KHS?,tanya_nilai_khs,,akademik,"KHS dapat dilihat melalui portal akademik setelah nilai diumumkan.
+📎 Info lengkap: https://portal.unri.ac.id"
+Cara cek KHS,tanya_nilai_khs,,akademik,"Mahasiswa dapat mengecek KHS melalui portal akademik UNRI.
+📎 Info lengkap: https://portal.unri.ac.id"
+Beasiswa,tanya_beasiswa,,beasiswa,"Informasi beasiswa UNRI mencakup KIP Kuliah, Beasiswa Prestasi, Beasiswa Bank Indonesia, dan beasiswa kerja sama lainnya.
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+info beasiswa unri,tanya_beasiswa,,beasiswa,"Informasi beasiswa UNRI dapat dilihat melalui pengumuman resmi universitas atau laman beasiswa UNRI.
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+Cara isi KRS,tanya_krs,,akademik,"KRS diisi melalui portal akademik UNRI dengan memilih semester, memilih mata kuliah, menyimpan KRS, lalu mencetak atau menyimpan bukti pengisian.
+📎 Info lengkap: https://portal.unri.ac.id"
+isi krs,tanya_krs,,akademik,"Pengisian KRS dilakukan melalui portal akademik UNRI.
+📎 Info lengkap: https://portal.unri.ac.id"
+tutorial isi krs,tanya_krs,,akademik,"Mahasiswa dapat mengisi KRS melalui portal akademik UNRI.
+📎 Info lengkap: https://portal.unri.ac.id"
+daftar wisuda online,tanya_wisuda,,akademik,"Wisuda dapat didaftarkan melalui portal akademik UNRI.
+📎 Info lengkap: https://akademik.unri.ac.id"
+wisuda online,tanya_wisuda,,akademik,"Pendaftaran wisuda dilakukan secara online melalui portal akademik.
+📎 Info lengkap: https://akademik.unri.ac.id"
+cara daftar unri,tanya_pendaftaran,,pendaftaran,"Calon mahasiswa dapat mendaftar melalui website resmi penerimaan UNRI.
+📎 Info lengkap: https://unri.ac.id/penerimaan-mahasiswa-baru"
+masuk unri,tanya_pendaftaran,,pendaftaran,"Informasi pendaftaran mahasiswa baru tersedia di website resmi UNRI.
+📎 Info lengkap: https://unri.ac.id/penerimaan-mahasiswa-baru"
+Apa jalur masuk UNRI?,tanya_pendaftaran,,pendaftaran,"Jalur masuk UNRI: SNBP, SNBT, Jalur Mandiri, dan jalur khusus lainnya
+📎 Info lengkap: https://unri.ac.id/penerimaan-mahasiswa-baru"
+Bagaimana cara daftar ke UNRI?,tanya_pendaftaran,,pendaftaran,"Pendaftaran melalui jalur SNBP/SNBT dilakukan via portal nasional, sedangkan jalur mandiri melalui website resmi UNRI
+📎 Info lengkap: https://unri.ac.id/penerimaan-mahasiswa-baru"
+Kapan pendaftaran SNBP?,tanya_pendaftaran,jalur=SNBP,pendaftaran,"Jadwal SNBP mengikuti kalender nasional yang ditetapkan pemerintah
+📎 Info lengkap: https://unri.ac.id/penerimaan-mahasiswa-baru"
+Kapan pendaftaran SNBT?,tanya_pendaftaran,jalur=SNBT,pendaftaran,"Jadwal SNBT mengikuti jadwal resmi seleksi nasional
+📎 Info lengkap: https://unri.ac.id/penerimaan-mahasiswa-baru"
+Di mana kampus UNRI?,informasi_umum,,informasi_umum,"Kampus utama UNRI berada di Jl. HR Soebrantas Km 12.5 Simpang Baru, Panam, Pekanbaru
+📎 Info lengkap: https://unri.ac.id/kontak"
+Nomor telepon UNRI?,tanya_kontak,,informasi_umum,"Telepon UNRI: (0761) 63272 | Email: website@unri.ac.id
+📎 Info lengkap: https://unri.ac.id/kontak"
+Email resmi UNRI?,tanya_kontak,,informasi_umum,"Email resmi UNRI: website@unri.ac.id
+📎 Info lengkap: https://unri.ac.id/kontak"
+Terima kasih,terima_kasih,,umum,Sama-sama! Semoga informasinya membantu 😊
+Makasih ya,terima_kasih,,umum,Sama-sama! Jangan ragu bertanya lagi kalau butuh info lainnya
+Oke terima kasih,terima_kasih,,umum,Sama-sama! Selamat belajar 🎓
+Bye,goodbye,,umum,Sampai jumpa! Semoga sukses kuliahnya 👋
+Dah,goodbye,,umum,Sampai jumpa!
+Tidak mengerti,fallback,,umum,"Maaf, saya belum bisa menjawab pertanyaan itu. Silakan hubungi Biro Akademik UNRI di (0761) 63272 untuk informasi lebih lanjut"
+Tidak tahu itu,fallback,,umum,"Maaf, informasi tersebut belum tersedia. Coba cek langsung di unri.ac.id atau hubungi pihak akademik UNRI"
+cara isi KRS gimana?,tanya_krs,,akademik,"KRS diisi lewat portal akademik UNRI (portal.unri.ac.id). Login pakai NIM dan password kamu, terus pilih menu KRS. Pastikan udah bayar UKT dulu ya biar bisa akses KRS!
+📎 Info lengkap: https://portal.unri.ac.id"
+kapan batas waktu pengisian KRS?,tanya_krs,,akademik,"Jadwal pengisian KRS ngikutin kalender akademik UNRI. Biasanya dibuka di awal semester, sekitar 1-2 minggu sebelum kuliah mulai. Cek kalender akademik di unri.ac.id/kalender-akademik buat tanggal pastinya.
+📎 Info lengkap: https://portal.unri.ac.id"
+KRS aku belum disetujui dosen PA gimana?,tanya_krs,,akademik,"Hubungi dosen PA (Pembimbing Akademik) kamu langsung — bisa via WA, email, atau dateng ke ruangannya. KRS harus disetujui PA sebelum deadline biar kamu bisa kuliah semester ini.
+📎 Info lengkap: https://portal.unri.ac.id"
+berapa maksimal SKS yang bisa diambil?,tanya_krs,,akademik,"Maksimal SKS yang bisa diambil tergantung IPK semester sebelumnya. Kalau IPK di atas 3.00 bisa ambil sampai 24 SKS, IPK 2.50-2.99 bisa 21 SKS, dan IPK di bawah 2.50 biasanya dibatasi 18 SKS.
+📎 Info lengkap: https://portal.unri.ac.id"
+bisa nggak ubah KRS setelah dikunci?,tanya_krs,,akademik,"Ada masa perubahan KRS (heregistrasi) biasanya 1 minggu setelah pengisian pertama. Di luar masa itu, perubahan harus lewat surat permohonan ke bagian akademik fakultas.
+📎 Info lengkap: https://portal.unri.ac.id"
+"lupa password portal akademik UNRI, gimana reset-nya?",tanya_krs,,akademik,"Hubungi UPT TIK UNRI atau bagian akademik fakultasmu. Bisa juga email ke helpdesk kampus. Bawa KTM atau identitas mahasiswa biar prosesnya lebih cepat.
+📎 Info lengkap: https://portal.unri.ac.id"
+apa itu dosen PA dan fungsinya apa?,tanya_krs,,akademik,"Dosen PA (Pembimbing Akademik) adalah dosen yang bertugas membimbing kamu selama kuliah — mulai dari persetujuan KRS, konsultasi akademik, sampai saat kamu ada masalah perkuliahan. Wajib konsultasi ke beliau tiap mau isi KRS!
+📎 Info lengkap: https://portal.unri.ac.id"
+KRS semester ganjil dibuka bulan apa?,tanya_krs,,akademik,"Biasanya KRS semester ganjil dibuka sekitar bulan Juli-Agustus, sebelum perkuliahan dimulai di September. Tanggal pastinya ada di kalender akademik UNRI tahun berjalan.
+📎 Info lengkap: https://portal.unri.ac.id"
+gimana kalau mata kuliah yang mau diambil sudah penuh?,tanya_krs,,akademik,"Kalau kuota penuh, coba cek apakah ada kelas paralel. Kalau nggak ada, kamu bisa minta rekomendasi ke dosen PA atau ke bagian akademik prodi untuk penambahan kuota.
+📎 Info lengkap: https://portal.unri.ac.id"
+apakah KRS bisa diisi dari HP?,tanya_krs,,akademik,"Bisa! Portal akademik UNRI bisa diakses dari browser HP. Pastikan koneksi internet stabil dan login dengan NIM + password yang benar di portal.unri.ac.id.
+📎 Info lengkap: https://portal.unri.ac.id"
+gimana cara lihat jadwal kuliah di UNRI?,tanya_kalender,,kalender,"Jadwal kuliah bisa dilihat di portal akademik UNRI setelah KRS disetujui. Login ke portal.unri.ac.id lalu cek menu jadwal kuliah. Biasanya juga ditempel di papan pengumuman jurusan.
+📎 Info lengkap: https://portal.unri.ac.id"
+jadwal kuliah semester ini kapan keluarnya?,tanya_kalender,,kalender,"Jadwal kuliah biasanya keluar bersamaan atau sesaat setelah masa pengisian KRS. Pantau terus portal akademik dan pengumuman di fakultas atau grup resmi prodi kamu.
+📎 Info lengkap: https://portal.unri.ac.id"
+ruang kuliah aku ada di mana ya?,tanya_kalender,,kalender,"Info ruang kuliah ada di portal akademik UNRI setelah jadwal diterbitkan. Biasanya juga diumumkan di grup kelas atau ditempel di papan info jurusan. Kampus UNRI ada di Jl. HR. Soebrantas KM 12,5 Pekanbaru.
+📎 Info lengkap: https://portal.unri.ac.id"
+kuliah dimulai jam berapa di UNRI?,tanya_kalender,,kalender,"Jam kuliah UNRI biasanya mulai dari pagi (07.30), siang (13.00), dan ada juga yang sore (15.30). Tergantung jadwal yang ditetapkan prodi masing-masing.
+📎 Info lengkap: https://portal.unri.ac.id"
+kalau jadwal kuliah tabrakan gimana?,tanya_kalender,,kalender,"Segera lapor ke dosen PA dan bagian akademik prodi. Mereka akan bantu cari solusi — bisa pindah kelas atau menyesuaikan jadwal. Jangan dibiarkan sampai UTS ya!
+📎 Info lengkap: https://portal.unri.ac.id"
+apakah ada perubahan jadwal kuliah bisa dilihat online?,tanya_kalender,,kalender,"Perubahan jadwal biasanya diumumkan lewat portal akademik, grup WhatsApp resmi kelas/prodi, atau papan pengumuman fakultas. Rajin-rajin pantau ya biar nggak ketinggalan info.
+📎 Info lengkap: https://portal.unri.ac.id"
+jadwal kuliah kelas reguler sama kelas pagi beda nggak?,tanya_kalender,,kalender,"Umumnya kelas reguler pagi dan siang berbeda jadwalnya. Semua info ada di portal akademik setelah KRS disetujui oleh dosen PA.
+📎 Info lengkap: https://portal.unri.ac.id"
+berapa hari dalam seminggu biasanya kuliah?,tanya_kalender,,kalender,"Tergantung jumlah SKS yang kamu ambil. Rata-rata mahasiswa kuliah 4-5 hari per minggu. Jadwal detail ada di portal akademik UNRI.
+📎 Info lengkap: https://portal.unri.ac.id"
+berapa UKT UNRI per semester?,tanya_ukt,,keuangan,"UKT (Uang Kuliah Tunggal) UNRI dibagi dalam beberapa kelompok (golongan 1-8) berdasarkan kemampuan ekonomi orang tua. Besarannya beda tiap fakultas dan prodi. Cek detail di pmb.unri.ac.id/informasi/biaya.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+kapan deadline bayar UKT semester ini?,tanya_ukt,,keuangan,"Deadline pembayaran UKT diumumkan di portal akademik dan website resmi unri.ac.id. Sempat ada perpanjangan untuk semester Genap 2025/2026. Selalu pantau pengumuman resmi ya!
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+bisa bayar UKT lewat mana aja?,tanya_ukt,,keuangan,"UKT UNRI bisa dibayar lewat bank yang ditunjuk kampus (biasanya BNI, BTN, atau bank lain yang bekerjasama). Bisa via teller, ATM, atau mobile banking. Kode bayar didapat dari portal akademik.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+gimana cara minta keringanan UKT?,tanya_ukt,,keuangan,"Kamu bisa ajukan permohonan keringanan UKT ke bagian kemahasiswaan fakultas. Siapkan dokumen pendukung seperti slip gaji/penghasilan orang tua, KK, dan surat keterangan tidak mampu jika perlu.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+apakah UKT bisa dicicil?,tanya_ukt,,keuangan,"Kebijakan cicilan UKT tergantung kebijakan UNRI tiap semester. Biasanya ada opsi ini untuk mahasiswa yang mengalami kesulitan. Tanyakan langsung ke bagian keuangan/kemahasiswaan fakultas.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+UKT golongan 1 itu untuk siapa?,tanya_ukt,,keuangan,"UKT golongan 1 (terendah) diperuntukkan bagi mahasiswa dari keluarga dengan penghasilan sangat rendah. Penetapan golongan berdasarkan data ekonomi yang diisi saat pendaftaran dan verifikasi kampus.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+"aku lupa bayar UKT, kena sanksi nggak?",tanya_ukt,,keuangan,"Kalau telat bayar UKT, kamu bisa nggak bisa ikut kuliah dan nggak bisa isi KRS. Segera bayar atau urus perpanjangan ke bagian keuangan akademik kampus.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+kalau mau pindah golongan UKT gimana caranya?,tanya_ukt,,keuangan,"Pengajuan perubahan golongan UKT bisa dilakukan dengan mengajukan surat permohonan ke bagian kemahasiswaan disertai bukti perubahan kondisi ekonomi keluarga. Ada periode khusus untuk pengajuan ini.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+apakah ada beasiswa yang bisa bantu bayar UKT?,tanya_ukt,,keuangan,"Ada! UNRI punya beberapa jalur beasiswa seperti KIP-Kuliah, beasiswa Riau Cerdas, beasiswa prestasi, dll. Info lengkap ada di pmb.unri.ac.id/informasi/beasiswa.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+UKT mahasiswa yang cuti akademik dibayar nggak?,tanya_ukt,,keuangan,"Mahasiswa yang mengambil cuti akademik resmi umumnya tidak membayar UKT penuh atau bahkan bebas UKT selama masa cuti, tergantung kebijakan berlaku. Konfirmasi ke bagian akademik fakultas.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+gimana cara ngajuin cuti akademik di UNRI?,tanya_cuti_akademik,,akademik,"Untuk cuti akademik, kamu harus mengajukan permohonan tertulis ke Dekan melalui bagian akademik fakultas. Lampirkan alasan yang jelas dan dokumen pendukung. Cuti harus disetujui sebelum semester dimulai.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apa aja syarat cuti akademik?,tanya_cuti_akademik,,akademik,"Syarat cuti akademik UNRI umumnya: sudah menempuh minimal 2 semester, punya alasan yang valid (sakit, masalah keluarga, dll), dan tidak sedang dalam sanksi akademik. Ajukan ke bagian akademik fakultas.
+📎 Info lengkap: https://akademik.unri.ac.id"
+berapa lama maksimal cuti akademik yang diperbolehkan?,tanya_cuti_akademik,,akademik,"Maksimal cuti akademik di UNRI umumnya 2 semester berturut-turut atau total tidak lebih dari 4 semester selama studi. Masa cuti tidak dihitung dalam batas waktu studi.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah masa cuti menambah masa studi?,tanya_cuti_akademik,,akademik,"Masa cuti akademik resmi yang disetujui kampus umumnya TIDAK dihitung sebagai masa studi aktif, jadi tidak mengurangi jatah waktu studi kamu. Tapi pastikan proses administrasinya lengkap ya.
+📎 Info lengkap: https://akademik.unri.ac.id"
+kalau mau aktif kuliah lagi setelah cuti gimana?,tanya_cuti_akademik,,akademik,"Setelah masa cuti selesai, kamu harus melakukan heregistrasi (daftar ulang) ke bagian akademik dan membayar UKT sesuai ketentuan yang berlaku. Jangan sampai lupa aktivasi status mahasiswamu!
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah bisa cuti mendadak di tengah semester?,tanya_cuti_akademik,,akademik,"Cuti di tengah semester sangat jarang disetujui dan butuh alasan sangat kuat (misal sakit berat). Prosedurnya sama — ajukan ke Dekan dengan dokumen lengkap. Nilai mata kuliah semester itu bisa hilang jika cuti disetujui.
+📎 Info lengkap: https://akademik.unri.ac.id"
+cuti akademik beda sama mangkir kuliah ya?,tanya_cuti_akademik,,akademik,"Beda banget! Cuti akademik adalah izin resmi dari kampus, sedangkan mangkir berarti tidak aktif tanpa izin. Mangkir bisa berujung di-DO (drop out) kalau lebih dari batas yang ditentukan.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah ada biaya administrasi untuk cuti akademik?,tanya_cuti_akademik,,akademik,"Ada biaya administrasi cuti yang relatif kecil, biasanya jauh lebih murah dari UKT penuh. Tanyakan besarannya ke bagian akademik/keuangan fakultas untuk info terkini.
+📎 Info lengkap: https://akademik.unri.ac.id"
+gimana cara lihat nilai/KHS di UNRI?,tanya_nilai_khs,,akademik,"KHS (Kartu Hasil Studi) bisa dilihat di portal akademik UNRI. Login ke portal.unri.ac.id dengan NIM dan password kamu, lalu pilih menu KHS atau Nilai.
+📎 Info lengkap: https://portal.unri.ac.id"
+kapan nilai ujian keluar?,tanya_nilai_khs,,akademik,"Nilai biasanya keluar 2-4 minggu setelah ujian akhir semester selesai. Dosen punya waktu untuk input nilai ke sistem. Kalau udah lewat sebulan belum keluar, coba tanyakan ke dosen pengampu.
+📎 Info lengkap: https://portal.unri.ac.id"
+"nilai aku ada yang salah, harus ngapain?",tanya_nilai_khs,,akademik,"Segera hubungi dosen pengampu mata kuliah tersebut dan laporkan ke bagian akademik prodi/jurusan. Bawa bukti seperti lembar ujian atau tugas. Ada batas waktu untuk klaim keberatan nilai.
+📎 Info lengkap: https://portal.unri.ac.id"
+apa itu IPK dan bedanya sama IPS?,tanya_nilai_khs,,akademik,"IPS (Indeks Prestasi Semester) adalah rata-rata nilai dalam satu semester. IPK (Indeks Prestasi Kumulatif) adalah rata-rata nilai dari seluruh semester yang sudah ditempuh.
+📎 Info lengkap: https://portal.unri.ac.id"
+nilai minimal kelulusan mata kuliah berapa?,tanya_nilai_khs,,akademik,"Umumnya nilai minimal kelulusan di UNRI adalah C (atau nilai angka 56-65). Kalau dapat D atau E, kamu harus ngulang mata kuliah tersebut.
+📎 Info lengkap: https://portal.unri.ac.id"
+gimana cara cetak KHS?,tanya_nilai_khs,,akademik,"KHS bisa dicetak langsung dari portal akademik UNRI. Login, pilih menu KHS, pilih semester yang diinginkan, lalu cetak. Untuk keperluan resmi, minta KHS yang sudah dilegalisir ke bagian akademik.
+📎 Info lengkap: https://portal.unri.ac.id"
+apakah nilai bisa diperbaiki?,tanya_nilai_khs,,akademik,"Ada mata kuliah yang bisa diulang untuk perbaikan nilai. Tapi kebijakan ini tergantung prodi masing-masing. Konsultasikan dengan dosen PA kamu ya.
+📎 Info lengkap: https://portal.unri.ac.id"
+IPK minimal untuk lulus S1 berapa?,tanya_nilai_khs,,akademik,"Untuk lulus S1 di UNRI, IPK minimal yang harus dicapai adalah 2.00. Namun untuk bisa mendaftar sebagian besar beasiswa atau program magang, IPK minimal biasanya 3.00.
+📎 Info lengkap: https://portal.unri.ac.id"
+nilai E artinya apa?,tanya_nilai_khs,,akademik,"Nilai E berarti Tidak Lulus. Kamu wajib mengulang mata kuliah tersebut di semester berikutnya. Nilai E tidak dihitung dalam perhitungan IPK tapi tetap tercatat di transkrip.
+📎 Info lengkap: https://portal.unri.ac.id"
+kalau dapet nilai A itu harus berapa nilainya?,tanya_nilai_khs,,akademik,"Nilai A di UNRI biasanya untuk rentang nilai 80-100 dengan bobot 4.00. Nilai A- untuk 75-79, nilai B+ untuk 70-74, dan seterusnya tergantung sistem penilaian prodi.
+📎 Info lengkap: https://portal.unri.ac.id"
+kapan wisuda UNRI diadakan?,tanya_wisuda,,akademik,"UNRI biasanya mengadakan wisuda beberapa kali dalam setahun, umumnya sekitar Februari, Juni/Juli, dan Oktober/November. Untuk jadwal pasti, cek di unri.ac.id/category/pengumuman atau ikuti pengumuman resmi.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apa syarat daftar wisuda di UNRI?,tanya_wisuda,,akademik,"Syarat wisuda umumnya: sudah lulus semua mata kuliah (nilai D/E sudah diperbaiki), lulus sidang skripsi/tugas akhir, bebas tanggungan perpustakaan, bebas tunggakan UKT, dan sudah mengembalikan semua inventaris kampus.
+📎 Info lengkap: https://akademik.unri.ac.id"
+gimana cara daftar wisuda?,tanya_wisuda,,akademik,"Pendaftaran wisuda biasanya dilakukan online lewat portal akademik atau sistem khusus wisuda UNRI. Nanti akan ada pengumuman resmi beserta panduan pendaftaran lengkap dari bagian akademik.
+📎 Info lengkap: https://akademik.unri.ac.id"
+biaya wisuda di UNRI berapa?,tanya_wisuda,,akademik,"Ada biaya untuk mengikuti wisuda yang mencakup berbagai keperluan acara. Besarannya bisa berbeda tiap periode. Info pastinya ada di pengumuman resmi wisuda dari pihak kampus.
+📎 Info lengkap: https://akademik.unri.ac.id"
+toga wisuda disewa atau beli sendiri?,tanya_wisuda,,akademik,"Di UNRI, toga untuk wisuda biasanya disewa dari kampus atau panitia yang ditunjuk. Kamu tidak perlu beli toga sendiri. Info peminjaman toga ada di pengumuman wisuda.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah orang tua bisa hadir di acara wisuda?,tanya_wisuda,,akademik,"Ya, orang tua/wali diperbolehkan hadir dengan jumlah tamu yang biasanya dibatasi (misal 2 orang per wisudawan). Ketentuan ini bisa berubah, jadi pantau pengumuman resmi panitia wisuda.
+📎 Info lengkap: https://akademik.unri.ac.id"
+ijazah diterima langsung saat wisuda?,tanya_wisuda,,akademik,"Biasanya ijazah dan transkrip nilai diserahkan saat hari wisuda atau beberapa hari setelahnya. Ada proses verifikasi administratif yang harus selesai dulu sebelum ijazah diterbitkan.
+📎 Info lengkap: https://akademik.unri.ac.id"
+kalau nggak bisa hadir wisuda gimana?,tanya_wisuda,,akademik,"Kamu bisa diwakili oleh orang tua/wali untuk menerima ijazah. Proses wisuda tetap berlangsung dan nama kamu akan dipanggil. Hubungi panitia wisuda untuk konfirmasi prosedur ketidakhadiran.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah lulusan predikat cum laude mendapat perlakuan khusus saat wisuda?,tanya_wisuda,,akademik,"Lulusan dengan predikat cum laude (IPK ≥ 3.51) biasanya mendapat penghargaan khusus, seperti disebut namanya secara tersendiri atau mendapat selempang/sertifikat penghargaan saat wisuda.
+📎 Info lengkap: https://akademik.unri.ac.id"
+berapa lama proses dari pendaftaran wisuda sampai hari H?,tanya_wisuda,,akademik,"Biasanya 1-2 bulan dari pembukaan pendaftaran wisuda hingga hari pelaksanaan. Dalam waktu itu ada proses verifikasi berkas, fitting toga, dan gladi resik.
+📎 Info lengkap: https://akademik.unri.ac.id"
+jadwal UTS dan UAS kapan?,tanya_jadwal_ujian,,kalender,"Jadwal UTS (Ujian Tengah Semester) dan UAS (Ujian Akhir Semester) tercantum di kalender akademik UNRI. Download kalender akademik terbaru di unri.ac.id/kalender-akademik untuk info lengkap.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+gimana cara lihat jadwal ujian akhir?,tanya_jadwal_ujian,,kalender,"Jadwal ujian akhir (UAS) biasanya diumumkan di portal akademik, papan pengumuman fakultas, dan grup resmi prodi sekitar 2-3 minggu sebelum ujian dimulai.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+kalau berhalangan hadir ujian gimana?,tanya_jadwal_ujian,,kalender,"Kalau berhalangan hadir ujian karena sakit atau alasan mendesak, segera hubungi dosen pengampu dan bagian akademik dengan membawa surat keterangan (misal surat dokter). Ada mekanisme ujian susulan untuk kasus tertentu.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+ujian susulan itu bisa nggak di UNRI?,tanya_jadwal_ujian,,kalender,"Ujian susulan bisa diminta dengan alasan yang valid dan bukti pendukung. Keputusan ada di tangan dosen pengampu. Segera lapor sebelum atau sesegera mungkin setelah ujian yang kamu lewatkan.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+berapa lama periode ujian akhir semester?,tanya_jadwal_ujian,,kalender,"Periode UAS biasanya berlangsung 2-3 minggu di akhir semester. Jadwal detail per mata kuliah diumumkan oleh bagian akademik fakultas.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+apakah boleh bawa catatan saat ujian?,tanya_jadwal_ujian,,kalender,"Tergantung dosen pengampu. Ada yang open book (boleh bawa catatan/buku), ada yang closed book. Dosen biasanya mengumumkan aturan ini sebelum ujian. Jangan asumsikan boleh bawa catatan kalau belum ada info resmi!
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+ujian online atau offline di UNRI?,tanya_jadwal_ujian,,kalender,"UNRI umumnya menyelenggarakan ujian secara offline (tatap muka) di kampus. Namun ada beberapa dosen yang mungkin menggunakan platform online seperti Google Form atau LMS. Ikuti instruksi dosen masing-masing.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+ruang ujian sama dengan ruang kuliah nggak?,tanya_jadwal_ujian,,kalender,"Belum tentu sama. Ruang ujian akan diumumkan di jadwal ujian resmi. Biasanya mahasiswa dibagi ke beberapa ruang berdasarkan nomor urut atau abjad NIM.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+apakah ada ujian praktikum?,tanya_jadwal_ujian,,kalender,"Untuk mata kuliah yang punya komponen praktikum, ada ujian atau responsi praktikum tersendiri. Jadwal dan formatnya ditentukan oleh dosen/asisten praktikum.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+berapa persen UAS dari total nilai?,tanya_jadwal_ujian,,kalender,"Bobot UAS bervariasi tergantung kebijakan dosen, tapi umumnya sekitar 30-40% dari total nilai akhir. Komponen lainnya: UTS, tugas, kehadiran, dan partisipasi kuliah.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+link portal akademik UNRI apa?,tanya_portal_akademik,,akademik,"Portal akademik UNRI bisa diakses di portal.unri.ac.id. Gunakan NIM sebagai username dan password yang sudah dibuat saat registrasi mahasiswa baru.
+📎 Info lengkap: https://portal.unri.ac.id"
+apa aja yang bisa dilakukan di portal akademik UNRI?,tanya_portal_akademik,,akademik,"Di portal akademik UNRI kamu bisa: isi dan lihat KRS, cek jadwal kuliah, lihat nilai/KHS, cetak transkrip sementara, daftar ujian, dan berbagai layanan akademik lainnya.
+📎 Info lengkap: https://portal.unri.ac.id"
+"portal akademik error, ke mana lapornya?",tanya_portal_akademik,,akademik,"Lapor ke UPT TIK UNRI atau helpdesk kampus. Bisa juga hubungi bagian akademik fakultas kamu. Coba juga clear cache browser atau ganti browser dulu.
+📎 Info lengkap: https://portal.unri.ac.id"
+apakah ada aplikasi mobile untuk portal akademik UNRI?,tanya_portal_akademik,,akademik,"Saat ini UNRI menggunakan portal berbasis web yang bisa diakses dari HP melalui browser. Pantau pengumuman resmi kampus untuk info aplikasi mobile jika ada.
+📎 Info lengkap: https://portal.unri.ac.id"
+gimana cara daftar akun portal akademik untuk mahasiswa baru?,tanya_portal_akademik,,akademik,"Mahasiswa baru biasanya mendapat username (NIM) dan password awal dari bagian akademik saat orientasi atau PKKMB. Segera ganti password setelah login pertama kali.
+📎 Info lengkap: https://portal.unri.ac.id"
+gimana cara minta transkrip nilai di UNRI?,tanya_transkrip,,akademik,"Transkrip nilai bisa diminta ke bagian akademik fakultas. Siapkan KTM dan form permohonan yang bisa didapat di bagian akademik. Proses biasanya 3-5 hari kerja.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah transkrip bisa dicetak sendiri dari portal?,tanya_transkrip,,akademik,"Transkrip sementara bisa dicetak dari portal akademik untuk keperluan internal. Tapi untuk keperluan resmi (melamar kerja, beasiswa, dll) harus minta yang sudah ditandatangani dan dilegalisir pejabat kampus.
+📎 Info lengkap: https://akademik.unri.ac.id"
+berapa biaya legalisir transkrip?,tanya_transkrip,,akademik,"Biaya legalisir dokumen akademik di UNRI umumnya sangat terjangkau atau bahkan gratis untuk kebutuhan tertentu. Tanyakan ke bagian akademik fakultas untuk tarif terkini.
+📎 Info lengkap: https://akademik.unri.ac.id"
+berapa lama proses transkrip resmi selesai?,tanya_transkrip,,akademik,"Proses pengurusan transkrip resmi biasanya memakan waktu 3-7 hari kerja tergantung antrian. Ajukan lebih awal kalau ada deadline yang mendesak.
+📎 Info lengkap: https://akademik.unri.ac.id"
+transkrip dalam bahasa Inggris bisa nggak?,tanya_transkrip,,akademik,"Bisa! UNRI bisa menerbitkan transkrip dalam bahasa Inggris untuk keperluan studi lanjut atau kerja di luar negeri. Mintakan ke bagian akademik dan sebutkan keperluannya.
+📎 Info lengkap: https://akademik.unri.ac.id"
+syarat sidang skripsi di UNRI apa aja?,tanya_skripsi,,akademik,"Syarat sidang skripsi umumnya: sudah menyelesaikan semua mata kuliah wajib, IPK minimal sesuai ketentuan prodi, draft skripsi sudah disetujui pembimbing, dan bebas plagiasi. Cek detail ke prodi masing-masing.
+📎 Info lengkap: https://akademik.unri.ac.id"
+berapa SKS skripsi di UNRI?,tanya_skripsi,,akademik,"Skripsi/tugas akhir umumnya bernilai 6 SKS di program S1. Tapi bisa berbeda tergantung prodi, jadi konfirmasi ke bagian akademik prodimu.
+📎 Info lengkap: https://akademik.unri.ac.id"
+gimana cara daftar sidang skripsi?,tanya_skripsi,,akademik,"Pendaftaran sidang skripsi dilakukan lewat bagian akademik prodi/jurusan setelah draft skripsi disetujui oleh dosen pembimbing. Lengkapi semua berkas yang diminta dan pilih jadwal yang tersedia.
+📎 Info lengkap: https://akademik.unri.ac.id"
+berapa lama proses bimbingan skripsi?,tanya_skripsi,,akademik,"Tidak ada batas waktu baku, tapi rata-rata mahasiswa menyelesaikan skripsi dalam 1-2 semester. Frekuensi bimbingan minimal yang disyaratkan biasanya 8-12 kali per semester.
+📎 Info lengkap: https://akademik.unri.ac.id"
+"kalau revisi pasca sidang, berapa lama batas waktunya?",tanya_skripsi,,akademik,"Batas waktu revisi skripsi setelah sidang biasanya 1-3 bulan, tergantung kebijakan prodi. Revisi harus disetujui oleh pembimbing dan penguji sebelum skripsi dinyatakan final.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah skripsi harus anti-plagiat?,tanya_skripsi,,akademik,"Ya! Skripsi wajib lolos uji anti-plagiat (biasanya dengan Turnitin atau tool serupa). Tingkat kemiripan maksimal yang diperbolehkan biasanya di bawah 20-25%. Cek ketentuan prodimu.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah bisa ambil judul skripsi yang sudah pernah dipakai?,tanya_skripsi,,akademik,"Tidak dianjurkan. Judul dan topik skripsi harus orisinal dan berbeda dengan penelitian sebelumnya. Konsultasikan ide topikmu dengan dosen pembimbing sejak awal.
+📎 Info lengkap: https://akademik.unri.ac.id"
+beasiswa apa aja yang ada di UNRI?,tanya_beasiswa,,beasiswa,"UNRI memiliki banyak beasiswa: KIP-Kuliah (untuk mahasiswa kurang mampu), beasiswa Riau Cerdas, beasiswa PPA, beasiswa prestasi, dan beasiswa dari lembaga swasta. Info lengkap di pmb.unri.ac.id/informasi/beasiswa.
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+gimana cara daftar KIP-Kuliah?,tanya_beasiswa,,beasiswa,"KIP-Kuliah didaftarkan saat seleksi masuk kuliah melalui portal kip-kuliah.kemdikbud.go.id. Kalau sudah kuliah, ada mekanisme pengajuan bagi yang memenuhi syarat. Tanyakan ke bagian kemahasiswaan.
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+syarat beasiswa prestasi di UNRI apa?,tanya_beasiswa,,beasiswa,"Umumnya syarat beasiswa prestasi: IPK minimal 3.00-3.50, aktif mengikuti kegiatan akademik, tidak menerima beasiswa lain, dan punya bukti prestasi (akademik/non-akademik). Detail tergantung jenis beasiswanya.
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+kapan pendaftaran beasiswa dibuka?,tanya_beasiswa,,beasiswa,"Jadwal pendaftaran beasiswa bervariasi tergantung jenis beasiswanya. Pantau terus pengumuman di unri.ac.id, media sosial resmi UNRI, dan papan pengumuman kemahasiswaan.
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+apakah penerima beasiswa boleh kerja part-time?,tanya_beasiswa,,beasiswa,"Tergantung ketentuan beasiswa masing-masing. Beberapa beasiswa memperbolehkan, beberapa tidak. Baca syarat dan ketentuan beasiswamu atau tanyakan ke pengelola beasiswa.
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+apa itu heregistrasi dan gimana caranya?,informasi_umum,,akademik,"Heregistrasi adalah proses daftar ulang tiap semester untuk mengaktifkan status mahasiswamu. Caranya: bayar UKT, lalu lakukan konfirmasi di portal akademik atau bagian akademik fakultas.
+📎 Info lengkap: https://portal.unri.ac.id"
+"kalau nggak heregistrasi, apa yang terjadi?",informasi_umum,,akademik,"Kalau tidak heregistrasi, status mahasiswamu menjadi tidak aktif. Kamu tidak bisa ikut kuliah, ujian, atau menggunakan fasilitas kampus. Jika dibiarkan berulang, bisa berujung pada pengunduran diri atau DO.
+📎 Info lengkap: https://portal.unri.ac.id"
+kapan batas waktu heregistrasi?,informasi_umum,,akademik,"Batas waktu heregistrasi ada di kalender akademik UNRI. Biasanya bersamaan dengan masa pembayaran UKT, di awal setiap semester. Jangan sampai terlewat!
+📎 Info lengkap: https://portal.unri.ac.id"
+mahasiswa baru juga harus heregistrasi?,informasi_umum,,akademik,"Ya! Mahasiswa baru juga wajib heregistrasi setelah dinyatakan diterima dan membayar UKT. Ini adalah langkah awal untuk aktivasi sebagai mahasiswa aktif UNRI.
+📎 Info lengkap: https://portal.unri.ac.id"
+gimana cara bikin KTM?,informasi_umum,,akademik,"KTM (Kartu Tanda Mahasiswa) dibuat saat registrasi mahasiswa baru. Biasanya difoto di kampus dan kartu diterima beberapa minggu kemudian. Tanyakan ke bagian kemahasiswaan untuk detailnya.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+"KTM aku hilang, gimana ngurus yang baru?",informasi_umum,,akademik,"Laporkan kehilangan ke bagian kemahasiswaan dan lampirkan surat keterangan kehilangan dari kepolisian. Ada biaya penggantian untuk KTM baru. Prosesnya biasanya 1-2 minggu.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+KTM bisa dipakai buat apa aja?,informasi_umum,,akademik,"KTM digunakan untuk identitas mahasiswa, akses perpustakaan, ikut ujian, kegiatan resmi kampus, dan ada beberapa tempat yang memberikan diskon khusus untuk pemegang KTM (bioskop, toko buku, dll).
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+apa syarat kelulusan S1 di UNRI?,tanya_kelulusan,,akademik,"Syarat kelulusan S1 UNRI: menyelesaikan 144-160 SKS (tergantung prodi), IPK minimal 2.00, lulus skripsi/tugas akhir, bebas tunggakan, dan memenuhi persyaratan kompetensi tambahan yang ditetapkan prodi.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apa predikat kelulusan di UNRI?,tanya_kelulusan,,akademik,"Predikat kelulusan: Memuaskan (IPK 2.00-2.75), Sangat Memuaskan (IPK 2.76-3.50), dan Cum Laude (IPK 3.51-4.00 dengan syarat tambahan seperti masa studi dan nilai minimal).
+📎 Info lengkap: https://akademik.unri.ac.id"
+maksimal berapa lama kuliah S1 di UNRI?,tanya_kelulusan,,akademik,"Maksimal masa studi S1 di UNRI adalah 7 tahun (14 semester) termasuk cuti. Jika melebihi batas ini tanpa keterangan yang valid, mahasiswa bisa dikeluarkan (DO).
+📎 Info lengkap: https://akademik.unri.ac.id"
+apa itu yudisium?,tanya_kelulusan,,akademik,"Yudisium adalah penetapan kelulusan mahasiswa secara resmi oleh pihak fakultas/universitas. Setelah yudisium, kamu resmi jadi sarjana meski belum ikut wisuda. Ijazah juga mulai diproses setelah yudisium.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah harus ikut wisuda untuk mendapat ijazah?,tanya_kelulusan,,akademik,"Tidak harus! Kamu sudah resmi lulus setelah yudisium. Ijazah tetap bisa diambil meski tidak hadir wisuda, dengan prosedur pengambilan yang ditetapkan bagian akademik.
+📎 Info lengkap: https://akademik.unri.ac.id"
+gimana cara minta surat keterangan aktif kuliah?,informasi_umum,,akademik,"Surat keterangan aktif kuliah bisa diminta ke bagian akademik fakultas atau lewat portal akademik. Biasanya gratis dan selesai dalam 1-3 hari kerja. Tunjukkan KTM saat mengurus.
+📎 Info lengkap: https://akademik.unri.ac.id"
+untuk apa surat keterangan mahasiswa aktif?,informasi_umum,,akademik,"Surat ini sering dibutuhkan untuk keperluan beasiswa, perpanjangan KIP, asuransi mahasiswa, mengurus BPJS, melamar magang, atau keperluan administratif lainnya.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah bisa minta surat keterangan lulus sebelum wisuda?,informasi_umum,,akademik,"Ya! Surat Keterangan Lulus (SKL) bisa diminta setelah yudisium dan sebelum wisuda. Berguna kalau kamu udah mau melamar kerja tapi ijazah belum terbit.
+📎 Info lengkap: https://akademik.unri.ac.id"
+surat rekomendasi dari kampus bisa diminta ke siapa?,informasi_umum,,akademik,"Surat rekomendasi bisa diminta ke dosen PA, dosen pengampu, atau Dekan/Wakil Dekan tergantung keperluannya. Hubungi yang bersangkutan jauh-jauh hari karena butuh waktu pembuatan.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apa itu PKL dan syaratnya di UNRI?,tanya_pkl_kkn,,akademik,"PKL (Praktik Kerja Lapangan) adalah program magang ke instansi/perusahaan. Syarat umumnya: sudah menempuh minimal 100 SKS, tidak sedang dalam sanksi akademik, dan mendapat persetujuan dari dosen PA dan prodi.
+📎 Info lengkap: https://lppm.unri.ac.id"
+gimana cara daftar KKN di UNRI?,tanya_pkl_kkn,,akademik,"KKN (Kukerta di UNRI) didaftarkan melalui LPPM UNRI di lppm.unri.ac.id. Ada periode pendaftaran tertentu, biasanya sebelum masa KKN dimulai. Pantau pengumuman resmi LPPM.
+📎 Info lengkap: https://lppm.unri.ac.id"
+KKN UNRI berapa SKS?,tanya_pkl_kkn,,akademik,"KKN (Kukerta) di UNRI umumnya bernilai 3-4 SKS. Durasinya biasanya 1-2 bulan di lokasi yang ditentukan. Tapi cek ketentuan terbaru di prodimu.
+📎 Info lengkap: https://lppm.unri.ac.id"
+apakah PKL dan skripsi bisa dilakukan bersamaan?,tanya_pkl_kkn,,akademik,"Bisa, tergantung kebijakan prodi. Beberapa mahasiswa mengintegrasikan data PKL ke dalam skripsi. Konsultasikan dengan dosen PA dan pembimbing skripsimu.
+📎 Info lengkap: https://lppm.unri.ac.id"
+perpustakaan UNRI ada di mana?,tanya_perpustakaan,,informasi_umum,"Perpustakaan pusat UNRI berlokasi di dalam kampus Bina Widya, Jl. HR. Soebrantas KM 12,5 Pekanbaru. Info lebih lanjut bisa cek lib.unri.ac.id.
+📎 Info lengkap: https://lib.unri.ac.id"
+gimana cara akses perpustakaan online UNRI?,tanya_perpustakaan,,informasi_umum,"Perpustakaan digital UNRI bisa diakses di lib.unri.ac.id menggunakan akun mahasiswa. Tersedia jurnal online, e-book, dan repository karya ilmiah mahasiswa.
+📎 Info lengkap: https://lib.unri.ac.id"
+apakah ada denda kalau telat kembaliin buku?,tanya_perpustakaan,,informasi_umum,"Ya, ada denda keterlambatan pengembalian buku di perpustakaan UNRI. Besaran dendanya bisa dicek langsung di perpustakaan atau website lib.unri.ac.id.
+📎 Info lengkap: https://lib.unri.ac.id"
+apakah bebas pustaka wajib untuk wisuda?,tanya_perpustakaan,,informasi_umum,"Ya! Bebas tanggungan perpustakaan adalah salah satu syarat wisuda di UNRI. Pastikan kamu sudah kembalikan semua pinjaman dan tidak punya tunggakan denda.
+📎 Info lengkap: https://lib.unri.ac.id"
+nomor WA atau kontak kampus UNRI berapa?,tanya_kontak,,informasi_umum,"Kontak resmi UNRI via WhatsApp: +62 812-6357-3999. Bisa juga hubungi lewat media sosial Instagram @humasuniversitasriau atau email ke bagian yang dituju.
+📎 Info lengkap: https://unri.ac.id/kontak"
+email resmi UNRI apa?,tanya_kontak,,informasi_umum,"UNRI bisa dihubungi melalui website resmi unri.ac.id. Untuk kontak spesifik, setiap fakultas dan unit punya email tersendiri yang bisa ditemukan di halaman masing-masing.
+📎 Info lengkap: https://unri.ac.id/kontak"
+di mana lokasi kampus UNRI?,tanya_kontak,,informasi_umum,"Kampus utama UNRI ada di Kampus Bina Widya KM. 12,5, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau, 28293, Indonesia.
+📎 Info lengkap: https://unri.ac.id/kontak"
+media sosial resmi UNRI apa aja?,tanya_kontak,,informasi_umum,"UNRI aktif di Facebook (humasunri), Instagram (@humasuniversitasriau), TikTok (@universitasriau.official), dan YouTube (UNRI TV). Ikutin semuanya biar nggak ketinggalan info penting!
+📎 Info lengkap: https://unri.ac.id/kontak"
+UNRI punya berapa fakultas?,tanya_fakultas,,fakultas,"UNRI punya 10 fakultas: FISIP, FKIP, FEB, FMIPA, Faperika, Pertanian, Teknik, Kedokteran, Hukum, dan Keperawatan. Plus Program Pascasarjana untuk jenjang S2 dan S3.
+📎 Info lengkap: https://unri.ac.id/fakultas"
+ada program pascasarjana di UNRI nggak?,tanya_fakultas,,fakultas,"Ada! UNRI punya Program Pascasarjana yang menawarkan program S2 dan S3 di berbagai bidang. Info lebih lanjut di pascasarjana.unri.ac.id.
+📎 Info lengkap: https://unri.ac.id/fakultas"
+gimana cara download kalender akademik UNRI?,tanya_kalender,,kalender,"Kalender akademik UNRI bisa didownload di unri.ac.id/kalender-akademik dalam format PDF. Gratis dan bisa disimpan di HP atau laptop kamu.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+kapan semester ganjil dan genap dimulai?,tanya_kalender,,kalender,"Biasanya semester ganjil dimulai sekitar September dan semester genap dimulai sekitar Februari/Maret. Tanggal pastinya ada di kalender akademik yang diterbitkan UNRI tiap tahun.
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+libur semester berapa lama?,tanya_kalender,,kalender,"Libur antar semester biasanya sekitar 1-2 bulan. Tapi jangan lupa, masa liburan juga bisa dimanfaatkan untuk KKN, magang, atau kegiatan produktif lainnya!
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+apa itu DO dan kapan mahasiswa bisa kena DO?,tanya_kelulusan,,peraturan,"DO (Drop Out) atau putus studi terjadi bila mahasiswa: melebihi batas studi maksimal (7 tahun untuk S1), tidak heregistrasi berturut-turut tanpa keterangan, atau melakukan pelanggaran berat aturan kampus.
+📎 Info lengkap: https://akademik.unri.ac.id"
+kalau IPK rendah terus apa bisa kena DO?,tanya_kelulusan,,peraturan,"IPK rendah saja belum tentu langsung DO, tapi mahasiswa akan mendapat peringatan akademik. Ada mekanisme bimbingan dari dosen PA. Namun jika tidak ada perbaikan dalam batas waktu tertentu, bisa berujung pada evaluasi status mahasiswa.
+📎 Info lengkap: https://akademik.unri.ac.id"
+apa itu beasiswa Riau Cerdas?,tanya_beasiswa,,beasiswa,"Beasiswa Riau Cerdas adalah beasiswa dari Pemerintah Provinsi Riau untuk mahasiswa berprestasi asal Riau. UNRI aktif menfasilitasi informasinya. Pantau pengumuman resmi kampus untuk info pendaftaran.
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+apa itu PKKMB?,informasi_umum,,informasi_umum,"PKKMB (Pengenalan Kehidupan Kampus bagi Mahasiswa Baru) adalah kegiatan orientasi wajib untuk mahasiswa baru UNRI. Di sini kamu akan mengenal kampus, aturan akademik, dan budaya kampus secara lengkap.
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+kapan jadwal ujian semester ini?,tanya_jadwal_ujian,,kalender,"Jadwal UTS dan UAS ada di kalender akademik UNRI di unri.ac.id/kalender-akademik
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+kapan libur semester?,tanya_jadwal_ujian,,kalender,"Jadwal libur semester tercantum di kalender akademik resmi UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+jadwal ujian akhir semester kapan?,tanya_jadwal_ujian,,kalender,"Jadwal UAS dapat dilihat di kalender akademik UNRI atau portal akademik
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+kapan mulai ujian?,tanya_jadwal_ujian,,kalender,"Tanggal mulai ujian ada di kalender akademik UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+libur akhir semester kapan?,tanya_jadwal_ujian,,kalender,"Jadwal libur semester ada di kalender akademik resmi UNRI
+📎 Info lengkap: https://unri.ac.id/kalender-akademik"
+jadwal kuliah semester ini kapan?,tanya_kalender,,kalender,"Jadwal kuliah bisa dilihat di portal akademik UNRI setelah KRS disetujui
+📎 Info lengkap: https://portal.unri.ac.id"
+gimana lihat jadwal mata kuliah?,tanya_kalender,,kalender,"Login ke portal.unri.ac.id untuk melihat jadwal kuliah yang sudah diinput
+📎 Info lengkap: https://portal.unri.ac.id"
+jadwal perkuliahan dimulai kapan?,tanya_kalender,,kalender,"Awal perkuliahan tercantum di kalender akademik UNRI
+📎 Info lengkap: https://portal.unri.ac.id"
+apa itu cuti akademik?,tanya_cuti_akademik,,akademik,"Cuti akademik adalah izin tidak kuliah selama satu semester atau lebih dengan tetap terdaftar sebagai mahasiswa UNRI
+📎 Info lengkap: https://akademik.unri.ac.id"
+berapa lama maksimal cuti akademik?,tanya_cuti_akademik,,akademik,"Cuti akademik maksimal 2 semester berturut-turut atau 4 semester total selama studi
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah cuti akademik mempengaruhi masa studi?,tanya_cuti_akademik,,akademik,"Masa cuti akademik yang diizinkan tidak dihitung sebagai masa studi aktif
+📎 Info lengkap: https://akademik.unri.ac.id"
+KRS itu ngapain?,tanya_krs,,akademik,"KRS digunakan untuk mendaftarkan mata kuliah yang akan diambil tiap semester
+📎 Info lengkap: https://portal.unri.ac.id"
+apakah KRS harus disetujui dosen PA?,tanya_krs,,akademik,"Ya, KRS perlu disetujui oleh Dosen Pembimbing Akademik (PA) sebelum resmi berlaku
+📎 Info lengkap: https://portal.unri.ac.id"
+apa itu UKT?,tanya_ukt,,keuangan,"UKT (Uang Kuliah Tunggal) adalah biaya kuliah per semester yang dibayar mahasiswa UNRI
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+UKT UNRI dibagi berapa golongan?,tanya_ukt,,keuangan,"UKT UNRI dibagi dalam beberapa golongan (1-8) berdasarkan kemampuan ekonomi keluarga
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+gimana cara keberatan UKT?,tanya_ukt,,keuangan,"Pengajuan keberatan atau banding UKT dapat dilakukan ke bagian kemahasiswaan UNRI
+📎 Info lengkap: https://unri.ac.id/mahasiswa"
+KHS itu apa?,tanya_nilai_khs,,akademik,"KHS (Kartu Hasil Studi) berisi nilai semua mata kuliah yang sudah ditempuh dalam satu semester
+📎 Info lengkap: https://portal.unri.ac.id"
+kapan KHS keluar?,tanya_nilai_khs,,akademik,"KHS biasanya keluar 2-4 minggu setelah UAS selesai, bisa dicek di portal akademik UNRI
+📎 Info lengkap: https://portal.unri.ac.id"
+nilai tidak keluar-keluar gimana?,tanya_nilai_khs,,akademik,"Jika nilai belum keluar setelah 4 minggu UAS, hubungi dosen pengampu atau bagian akademik fakultas
+📎 Info lengkap: https://portal.unri.ac.id"
+apa syarat wisuda?,tanya_wisuda,,akademik,"Syarat wisuda UNRI: lulus semua mata kuliah, bebas tanggungan perpustakaan, bebas keuangan, dan nilai TOEFL memenuhi syarat
+📎 Info lengkap: https://akademik.unri.ac.id"
+berapa biaya wisuda UNRI?,tanya_wisuda,,akademik,"Biaya wisuda UNRI dapat dicek di portal akademik saat pendaftaran wisuda dibuka
+📎 Info lengkap: https://akademik.unri.ac.id"
+apakah wajib ikut wisuda?,tanya_wisuda,,akademik,"Wisuda tidak wajib, namun sangat disarankan karena merupakan momen resmi kelulusan
+📎 Info lengkap: https://akademik.unri.ac.id"
+makasih,terima_kasih,,umum,Sama-sama! Senang bisa membantu 😊
+thanks,terima_kasih,,umum,You're welcome!
+ok makasih ya,terima_kasih,,umum,Sama-sama! Semoga bermanfaat
+thx,terima_kasih,,umum,Sama-sama!
+terimakasih banyak,terima_kasih,,umum,"Sama-sama, semoga sukses kuliahnya 🎓"
+hallo,greeting,,umum,Halo! Ada yang bisa saya bantu?
+hi,greeting,,umum,Hi! Silakan tanyakan informasi akademik UNRI
+pagi kak,greeting,,umum,Selamat pagi! Ada yang bisa dibantu?
+siang kak,greeting,,umum,Selamat siang! Ada yang bisa dibantu?
+malam kak,greeting,,umum,Selamat malam! Ada yang bisa saya bantu?
+beasiswa apa saja yang ada di UNRI?,tanya_beasiswa,,beasiswa,"UNRI memiliki banyak beasiswa: KIP-Kuliah, beasiswa prestasi, BI, dan beasiswa kerjasama
+📎 Info lengkap: https://unri.ac.id/beasiswa"
+beasiswa di UNRI apa aja?,tanya_beasiswa,,beasiswa,"Beasiswa tersedia di UNRI antara lain KIP-Kuliah, beasiswa prestasi, dan beasiswa kerjasama
+📎 Info lengkap: https://unri.ac.id/beasiswa"
